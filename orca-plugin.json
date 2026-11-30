@@ -1,0 +1,47 @@
+{
+	"$schema": "https://orca.sh/schemas/plugin.json",
+	"manifestVersion": 2,
+	"id": "pix-sudo",
+	"name": "Pix Sudo",
+	"version": "0.1.0",
+	"description": "Shows pix_sudo root-approval and password prompts from OMP in Orca's sidebar.",
+	"engines": {
+		"orca": ">=1.4.248"
+	},
+	"execution": "trusted-worker",
+	"pluginApi": 1,
+	"main": "src/worker.ts",
+	"contributes": {
+		"panels": [
+			{
+				"id": "sudo",
+				"title": "Sudo",
+				"icon": "terminal",
+				"entry": "src/panel.tsx",
+				"ui": "components"
+			}
+		],
+		"commands": [
+			{
+				"id": "sudo.open",
+				"title": "Open Pix Sudo",
+				"when": "global"
+			}
+		],
+		"statusBarItems": [
+			{
+				"id": "sudo",
+				"text": "Sudo ready",
+				"icon": "terminal",
+				"tone": "neutral",
+				"tooltip": "pix-sudo bridge",
+				"command": "sudo.open"
+			}
+		]
+	},
+	"capabilities": [
+		{
+			"kind": "notifications:show"
+		}
+	]
+}

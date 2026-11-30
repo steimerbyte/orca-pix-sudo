@@ -1,0 +1,15 @@
+{
+	"name": "orca-pix-sudo",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"description": "Orca plugin that surfaces the OMP pix-sudo approval prompt in Orca's sidebar.",
+	"scripts": {
+		"check": "tsc -p .",
+		"test": "orca plugin test . --json"
+	},
+	"devDependencies": {
+		"@types/node": "^22.10.0",
+		"typescript": "^5.7.0"
+	}
+}
