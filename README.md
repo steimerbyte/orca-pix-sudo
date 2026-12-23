@@ -49,3 +49,9 @@ fingerprint binds to this folder; later edits reload automatically.
 - `src/worker.ts` — socket lifecycle, panel handles, status bar, auto-open.
 - `src/panel.tsx` — the UI.
 - `src/paths.ts` — socket directory with owner and symlink checks.
+
+## License
+
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © 2026 steimerbyte · SPDX: `LicenseRef-MITNC-1.0`
+
+Source-available, not OSI open source. MIT-style terms for everyone except Anthropic, PBC and its affiliates.
